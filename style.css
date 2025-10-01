@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+}
+
+#waterBottle {
+    width: 400px;
+    height: auto;
+    cursor: pointer;
+}
+
+#waterBottlesCounter {
+    font-size: 30px;
+}
