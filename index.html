@@ -4,15 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./img/waterbottle.png" type="image/x-icon">
     <title>water bottle clicker</title>
 </head>
 <body>
-    <p id="waterBottlesCounter"></p>
+    <p id="waterBottlesCounter" class="big"></p>
+    <p id="waterBottlesPerClickCounter"></p>
+    <p id="rebirthCounter"></p>
     <img src="./img/waterbottle.png" alt="water bottle" id="waterBottle">
+    <div id="cheatsContainer" hidden>
+        <hr>
+        <p class="big">cheats</p>
+        <button id="addWaterBottlesButton">add water bottles</button>
+        <button id="setWaterBottlesButton">set water bottles</button>
+        <button id="addRebirthsButton">add rebirths</button>
+        <button id="setRebirthsButton">set rebirths</button>
+    </div>
     <hr>
+    <p class="big">shop</p>
     <button id="upgrade1">double water bottle (x2 water bottles/click, 100 water bottles)</button>
     <button id="upgrade2">triple water bottle (x3 water bottles/click, 500 water bottles)</button>
-    <button id="upgrade3">lots of water bottles (x5 water bottles/click, 1000 water bottles)</button>
+    <button id="upgrade3">big water bottles (x5 water bottles/click, 1,000 water bottles)</button>
+    <button id="rebirth1">rebirth (10,000 water bottles)</button>
+    <hr>
+    <p class="big">achievements</p>
+    <p id="achievementCounter"></p>
+    <div id="achievementContainer">
+        <p hidden>1. take a sip: click the water bottle once</p>
+        <p hidden>2. double trouble: buy the first upgrade</p>
+        <p hidden>3. three's a crowd: buy the second upgrade</p>
+        <p hidden>4. big guys: buy the third upgrade</p>
+        <p hidden>5. where'd my water bottles go: rebirth once</p>
+    </div>
+    <hr>
+    <p>v1.0.1 | <a href="https://bradhamter.duckdns.org" target="_blank" rel="noopener noreferrer">bradhamter</a> | <a href="https://discord.gg/2gnsHXCdgp" target="_blank" rel="noopener noreferrer">discord</a></p>
     <script src="./game.js"></script>
 </body>
 </html>

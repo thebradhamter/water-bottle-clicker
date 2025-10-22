@@ -8,6 +8,14 @@ body {
     cursor: pointer;
 }
 
-#waterBottlesCounter {
+.big {
     font-size: 30px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+    border-radius: 5px;
+    margin-bottom: 3px;
 }
