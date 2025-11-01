@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="shortcut icon" href="./img/waterbottle.png" type="image/x-icon">
+    <link rel="stylesheet" href="./static/style.css">
+    <link rel="shortcut icon" href="./static/waterbottle.png" type="image/x-icon">
     <title>water bottle clicker</title>
 </head>
 <body>
     <p id="waterBottlesCounter" class="big"></p>
     <p id="waterBottlesPerClickCounter"></p>
     <p id="rebirthCounter"></p>
-    <img src="./img/waterbottle.png" alt="water bottle" id="waterBottle">
+    <div id="waterBottleContainer">
+        <img src="./static/waterbottle.png" alt="water bottle" id="waterBottle">
+    </div>
     <div id="cheatsContainer" hidden>
         <hr>
         <p class="big">cheats</p>
@@ -37,7 +39,12 @@
         <p hidden>5. where'd my water bottles go: rebirth once</p>
     </div>
     <hr>
-    <p>v1.0.1 | <a href="https://bradhamter.duckdns.org" target="_blank" rel="noopener noreferrer">bradhamter</a> | <a href="https://discord.gg/2gnsHXCdgp" target="_blank" rel="noopener noreferrer">discord</a></p>
-    <script src="./game.js"></script>
+    <p class="big">credits | v1.1</p>
+    <p>main developer: <a href="https://bradhamter.duckdns.org" target="_blank" rel="noopener noreferrer">bradhamter</a></p>
+    <p>background music: captainriley5gaming</p>
+    <p>background: <a href="https://www.pexels.com/@nicole-avagliano-1132392" target="_blank" rel="noopener noreferrer">Nicole Avagliano</a></p>
+    <audio loop src="./static/bgmusic.mp3" id="bgMusic"></audio>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="./static/game.js"></script>
 </body>
 </html>

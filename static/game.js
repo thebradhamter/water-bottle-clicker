@@ -2,6 +2,7 @@ const waterBottlesCounter = document.getElementById("waterBottlesCounter");
 const waterBottlesPerClickCounter = document.getElementById("waterBottlesPerClickCounter");
 const rebirthCounter = document.getElementById("rebirthCounter");
 const waterBottle = document.getElementById("waterBottle");
+const bgMusic = document.getElementById("bgMusic");
 
 const cheatButton = document.createElement("span");
 cheatButton.innerHTML = ":";
@@ -102,6 +103,11 @@ waterBottle.addEventListener("click", () => {
     waterBottles += waterBottlesPerClick+getRebirthBoost();
     updateUI();
     unlockAchievement(1);
+    bgMusic.play();
+    waterBottle.style.transform = "scale(1.05)";
+    setTimeout(() => {
+        waterBottle.style.transform = "scale(1)";
+    }, 100);
 });
 
 cheatButton.addEventListener("click", () => {
@@ -156,7 +162,7 @@ setRebirthsButton.addEventListener("click", () => {
 upgrade1.addEventListener("click", () => {
     waterBottles -= upgrade1cost;
     waterBottlesPerClick *= 2;
-    waterBottle.src = "./img/doublewaterbottle.png";
+    waterBottle.src = "./static/doublewaterbottle.png";
     upgrade1.style.display = "none";
     updateUI();
     unlockAchievement(2);
@@ -165,7 +171,7 @@ upgrade1.addEventListener("click", () => {
 upgrade2.addEventListener("click", () => {
     waterBottles -= upgrade2cost;
     waterBottlesPerClick *= 3;
-    waterBottle.src = "./img/triplewaterbottle.png";
+    waterBottle.src = "./static/triplewaterbottle.png";
     upgrade2.style.display = "none";
     updateUI();
     unlockAchievement(3);
@@ -174,7 +180,7 @@ upgrade2.addEventListener("click", () => {
 upgrade3.addEventListener("click", () => {
     waterBottles -= upgrade3cost;
     waterBottlesPerClick *= 5;
-    waterBottle.src = "./img/bigwaterbottles.webp";
+    waterBottle.src = "./static/bigwaterbottles.webp";
     upgrade3.style.display = "none";
     updateUI();
     unlockAchievement(4);
@@ -185,7 +191,7 @@ rebirth1.addEventListener("click", () => {
     rebirths += 1;
     waterBottles = 0;
     waterBottlesPerClick = 1;
-    waterBottle.src = "./img/waterbottle.png";
+    waterBottle.src = "./static/waterbottle.png";
     for (const upgradeKey in upgrades) {
         if (!Object.hasOwn(upgrades, upgradeKey)) continue;
         const upgrade = upgrades[upgradeKey];
